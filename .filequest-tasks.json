@@ -1,0 +1,32 @@
+{
+  "tasks": {
+    "fix range picker": {
+      "name": "fix range picker",
+      "files": [
+        {
+          "path": "src/components/Range.vue",
+          "done": false,
+          "addedAt": "2026-02-04T20:55:29.279Z"
+        }
+      ],
+      "created": "2026-02-04T16:46:48.092Z"
+    },
+    "fix fileupload": {
+      "name": "fix fileupload",
+      "files": [
+        {
+          "path": "src/components/FileUpload.vue",
+          "done": false,
+          "addedAt": "2026-02-04T20:58:06.429Z"
+        },
+        {
+          "path": "src/components/Range.vue",
+          "done": false,
+          "addedAt": "2026-02-04T20:58:39.540Z"
+        }
+      ],
+      "created": "2026-02-04T20:57:59.463Z"
+    }
+  },
+  "activeTask": "fix fileupload"
+}
